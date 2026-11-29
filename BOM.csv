@@ -1,5 +1,4 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-3D print,1,#printing-legion,$25,$25,https://printlegion.hackclub.com/
 PCB,1,lioncircuits,$15.42,$15.42,https://www.lioncircuits.com/quote
 OLED,1,robu.in,$2.31,$2.31,https://robu.inhttps://robu.in/product/0-96-inch-i2c-iic-oled-lcd-module-4pin-with-vcc-g
 SmartElex I2S Audio Breakout,1,robu,$2.04,$2.04,https://robu.in/product/smartelex-i2s-audio-breakout-max98357a/?gad_source=1&gad_campaignid=18585959909&gbraid=0AAAAADvLFWc45-oZO6cgk0EQswTIPcYto&gclid=CjwKCAjw_9bWBhBGEiwAomyTIlhAQQEx5eKc3236O3AF8oBiK3bvH5T5GiiI0qBz3UgBim7wRTp9exoC9CYQAvD_BwE
@@ -12,4 +11,5 @@ TP4056,1,robu,$0.20,$0.20,https://robu.in/product/tp4056-1a-li-ion-lithium-batte
 Buzzer,1,robu,$0.51,$0.51,https://robu.in/product/1-month-warranty-1248/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWcrMiEwynUW87yeH17Xv32ce&gclid=Cj0KCQjwuJLWBhD_ARIsAIBcRUxGCAS71oB2BlUxwYYTC48iDfHeYkQsuDmmuFkoe_KtBrDu62iPU64aAiYgEALw_wcB
 Male header,1,robu,$0.01,$0.01,https://robu.in/product/1-month-warranty-1248/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWcrMiEwynUW87yeH17Xv32ce&gclid=Cj0KCQjwuJLWBhD_ARIsAIBcRUxGCAS71oB2BlUxwYYTC48iDfHeYkQsuDmmuFkoe_KtBrDu62iPU64aAiYgEALw_wcB
 Female headers,4,robu,$0.78,$3.12,https://robu.in/product/2mm-pitch-female-berg-strip-40x1-2pcs/?gad_source=1&gad_campaignid=17427802703&gbraid=0AAAAADvLFWcrMiEwynUW87yeH17Xv32ce&gclid=Cj0KCQjwuJLWBhD_ARIsAIBcRUxoKQc4Z83b6AfJsmGhTEEvEALxjl7FB4CuvGB2jcErwxyRumMOagkaAn4fEALw_wcB
+3D print,1,printing-legion,$21.00,$21.00,https://printlegion.hackclub.com/
 Estimated total shipping,1,,,$3.00,

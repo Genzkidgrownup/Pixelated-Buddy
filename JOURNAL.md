@@ -60,8 +60,8 @@
 
 So i was recording lapse and again it glitched out sometime i dont know how , mostly i have a bad internet conection that's why i worked for 1hr 30mins almost and it's showing 54 minutes recorded so i am writing this journal for timelapse of WEEK 4 day 5 part 1 .
 
-Here i am trying to upgrade my deskbuddy with RTC and will add a esp32 in the PCB with RCT and oled connections and some touches sensor and a buzzer for making it a time clock buddy too if needed
-I am separating it to 2 esp32 so their is no lag or MENU problem in oled which we would have faced and it will run BT speaker and time clock independently
+Here i am trying to upgrade my deskbuddy with RTC and will add a esp32 in the PCB with RCT and oled connections and some touches sensor and a buzzer for making it a time clock buddy too if needed 
+I am separating it to 2 esp32 so their is no lag or MENU problem in oled which we would have faced and it will run BT speaker and time clock independently 
 Mostly i do timelapses but this glitch comes so i did the 30mins journal.
 
 ![image](https://halflife.hackclub-assets.com/sessions/fEl27nUId85bdpY1FRjmh6N1ebYpyxYm/473f3f22741aea10dbbc58c22c4fa86c238459f2f53caf9eb80e262435af30fc.png)
@@ -84,17 +84,17 @@ Mostly i do timelapses but this glitch comes so i did the 30mins journal.
 
 **1.73h**
 
-HI so again the system crashed some how but this time i think i lost like 30 minutes
+HI so again the system crashed some how but this time i think i lost like 30 minutes 
 here is the screenshot :
 
 ![Screenshot 2026-10-30 222310](https://halflife.hackclub-assets.com/sessions/fEl27nUId85bdpY1FRjmh6N1ebYpyxYm/6e6cc7ee1da75cbddbdfb3eb4734a7760d31ab56317276f3d8b26689574f77e6.png)
 
 It was in a timelapse i am recording right now , So i thought to journal it .
-In this session i finally coded the whole system
-with alarm working buzzer playing when alarm hits
+In this session i finally coded the whole system 
+with alarm working buzzer playing when alarm hits 
 and timelapse glitch is also fixed.
-I faced some problems such as when i used millis() , it was not resetting thought i need to write in guide that User needs to click the reset button to refresh the whole thing but found it how to make it working by putting a flag in the second checker system where it checks and makes the previous entries false and by using millis() - starttime , i did it yayay
-IN alarm system once of the issues i faced that was when alarm is off it is again bouncing back to alarm system so i put a flag that checks alarm is over or not and globally i set it to true and when alarm gets off it goes false .so i added it in the alarm system that if(alarmst == false){break;} and it worked and one of the major is issues was solved .
+I faced some problems such as when i used millis() , it was not resetting thought i need to write in guide that User needs to click the reset button to refresh the whole thing but found it how to make it working by putting a flag in the second checker system where it checks and makes the previous entries false and by using millis() - starttime , i did it yayay 
+IN alarm system once of the issues i faced that was when alarm is off it is again bouncing back to alarm system so i put a flag that checks alarm is over or not and globally i set it to true and when alarm gets off it goes false .so i added it in the alarm system that if(alarmst == false){break;} and it worked and one of the major is issues was solved . 
 IT really feels great to code from scratch without even using one line of AI.
 LOL...
 In next i will update my PCB so it can support the oled and another ESP32 and a buzzer .
